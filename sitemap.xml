@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://farmsubs.com/</loc></url>
-  <url><loc>https://farmsubs.com/demo.html</loc></url>
-  <url><loc>https://farmsubs.com/pricing.html</loc></url>
-  <url><loc>https://farmsubs.com/contact.html</loc></url>
-  <url><loc>https://farmsubs.com/terms.html</loc></url>
-  <url><loc>https://farmsubs.com/privacy.html</loc></url>
+  <url><loc>https://farmsubnet.com/</loc></url>
+  <url><loc>https://farmsubnet.com/network.html</loc></url>
+  <url><loc>https://farmsubnet.com/services.html</loc></url>
+  <url><loc>https://farmsubnet.com/how-it-works.html</loc></url>
+  <url><loc>https://farmsubnet.com/demo.html</loc></url>
+  <url><loc>https://farmsubnet.com/pricing.html</loc></url>
+  <url><loc>https://farmsubnet.com/contact.html</loc></url>
+  <url><loc>https://farmsubnet.com/terms.html</loc></url>
+  <url><loc>https://farmsubnet.com/privacy.html</loc></url>
 </urlset>

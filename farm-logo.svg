@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FarmSubs logo">
-  <rect width="64" height="64" rx="17" fill="#DDF77E"/>
-  <circle cx="42" cy="20" r="7" fill="#E67C56"/>
-  <path d="M12 43C21 36 30 36 40 43M12 52C22 45 34 45 52 53" stroke="#16442F" stroke-width="5" stroke-linecap="round"/>
-  <path d="M18 29C24 21 33 20 40 25" stroke="#317A4C" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Farmsubnet logo">
+  <circle cx="32" cy="32" r="31" fill="#D7F56A"/>
+  <path d="M32 32C30 18 40 10 53 10C53 24 46 33 32 32Z" fill="#103723"/>
+  <path d="M30 32C18 32 12 25 12 14C24 14 30 21 30 32Z" fill="#38784B"/>
+  <path d="M32 29V42M32 42L16 49M32 42L48 49" fill="none" stroke="#103723" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="16" cy="49" r="5" fill="#103723"/>
+  <circle cx="32" cy="42" r="5" fill="#103723"/>
+  <circle cx="48" cy="49" r="5" fill="#103723"/>
 </svg>
